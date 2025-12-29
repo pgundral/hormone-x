@@ -1,0 +1,26 @@
+Higher Education:
+count    7858.000000
+mean       36.622041
+std         8.812237
+min         6.000000
+25%        29.000000
+50%        37.000000
+75%        44.000000
+max        56.000000
+Name: AgeAtDiagnosis, dtype: float64
+
+No Higher Education:
+count    5401.000000
+mean       36.695242
+std         8.802403
+min         0.000000
+25%        29.000000
+50%        37.000000
+75%        44.000000
+max        55.000000
+Name: AgeAtDiagnosis, dtype: float64
+
+T-Test Results:
+T-Statistic: -0.4702753445888556
+P-Value: 0.6381671405978333
+Interpretation: The difference in means is not statistically significant (p >= 0.05).

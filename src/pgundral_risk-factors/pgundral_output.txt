@@ -1,0 +1,203 @@
+192450|["Retention of urine"]|1
+43530652|["Chronic intractable migraine without aura"]|851
+438130|["Opioid abuse"]|531
+4129902|["Neoplasm of prostate"]|2206
+4289517|["Loss of taste"]|439
+254761|["Cough"]|563
+261325|["Pulmonary emphysema"]|407
+4043241|["Familial Alzheimer's disease of early onset"]|199
+320128|["Essential hypertension"]|7754
+4296204|["Epidermal burn of skin"]|279
+4188598|["High risk pregnancy"]|2
+200970|["Carcinoma in situ of prostate"]|1991
+313217|["Atrial fibrillation"]|1794
+45763582|["Blindness due to type 2 diabetes mellitus"]|36
+4285898|["Polyp of colon"]|2561
+43530656|["Nonproliferative retinopathy due to type 2 diabetes mellitus"]|2257
+4160043|["Chiari malformation type II"]|3
+37311061|["COVID-19"]|857
+4230399|["Closed fracture of hip"]|324
+4229440|["Chronic congestive heart failure"]|1167
+40479768|["Injury of anterior cruciate ligament"]|62
+4055754|["Impacted molars"]|844
+4134304|["Fracture subluxation of wrist"]|549
+4152936|["Laceration of thigh"]|415
+316139|["Heart failure"]|62
+257012|["Chronic sinusitis"]|4328
+375671|["Concussion with loss of consciousness"]|175
+4166224|["Rupture of appendix"]|264
+4089228|["Sputum finding"]|289
+4214746|["Severe anxiety (panic)"]|5659
+4237458|["Fracture of clavicle"]|587
+4218389|["Whiplash injury to neck"]|641
+75860|["Constipation"]|6
+40486433|["Perennial allergic rhinitis"]|7
+4048695|["Fracture of vertebral column without spinal cord injury"]|14
+4051466|["Childhood asthma"]|10
+31967|["Nausea"]|53
+4116491|["Urinary tract infection caused by Escherichia coli"]|290
+4207204|["Excessive salivation"]|16
+43530685|["Proliferative retinopathy due to type 2 diabetes mellitus"]|672
+45768458|["Victim of intimate partner abuse"]|43346
+4059173|["Fracture of ankle"]|563
+314754|["Wheezing"]|197
+442752|["Muscle pain"]|139
+4110591|["Small cell carcinoma of lung"]|136
+4059650|["Risk activity involvement"]|4050
+72418|["Scoliosis deformity of spine"]|2
+40405599|["Fibromyalgia"]|301
+4226121|["Retinopathy due to type 2 diabetes mellitus"]|3767
+381677|["Spina bifida occulta"]|3
+4078393|["Miscarriage in first trimester"]|2925
+380378|["Epilepsy"]|249
+4035415|["Tear of meniscus of knee"]|56
+44782520|["Chronic paralysis due to lesion of spinal cord"]|11
+4234597|["Misuses drugs"]|1618
+45769905|["Microalbuminuria due to type 2 diabetes mellitus"]|1030
+197500|["Primary malignant neoplasm of colon"]|93
+28060|["Streptococcal sore throat"]|1413
+44782746|["Acute deep venous thrombosis"]|119
+134438|["Contact dermatitis"]|23
+4311765|["Secondary malignant neoplasm of colon"]|51
+74472|["Congenital deformity of foot"]|4
+378253|["Headache"]|126
+4294548|["Acute bacterial sinusitis"]|803
+4120613|["Acquired coagulation disorder"]|50
+37016354|["Neuropathy due to type 2 diabetes mellitus"]|4840
+4155034|["Laceration of forearm"]|372
+4196262|["Metastasis from malignant tumor of prostate"]|370
+133834|["Atopic dermatitis"]|48
+321042|["Cardiac arrest"]|851
+45757499|["Proteinuria due to type 2 diabetes mellitus"]|46
+40479422|["Injury of medial collateral ligament of knee"]|94
+43530622|["Chronic neck pain"]|1474
+4309027|["Idiopathic atrophic hypothyroidism"]|205
+444362|["Suicidal deliberate poisoning"]|1
+37017023|["Recurrent rectal polyp"]|839
+378419|["Alzheimer's disease"]|1529
+4341247|["Protracted diarrhea"]|116
+4142905|["Fracture of rib"]|274
+4156265|["Facial laceration"]|414
+4145808|["Diarrhea symptom"]|51
+318800|["Gastroesophageal reflux disease"]|13
+4195085|["Nasal congestion"]|42
+198199|["Pyelonephritis"]|3
+378001|["Concussion with no loss of consciousness"]|664
+4180790|["Malignant tumor of colon"]|213
+375800|["Dystonia"]|5
+436676|["Posttraumatic stress disorder"]|32
+4310703|["Non-small cell carcinoma of lung, TNM stage 1"]|685
+4094814|["Bullet wound"]|63
+4195694|["Acute respiratory distress syndrome"]|176
+81902|["Urinary tract infectious disease"]|4
+443597|["Chronic kidney disease stage 3"]|46
+440674|["Gout"]|201
+439393|["Pre-eclampsia"]|111
+4120314|["Hypertriglyceridemia"]|13080
+193591|["Meconium ileus"]|3
+4080695|["Passive conjunctival congestion"]|10
+40277917|["Intellectual disability"]|8
+45770830|["Macular edema and retinopathy due to type 2 diabetes mellitus"]|893
+440448|["Appendicitis"]|928
+40481087|["Viral sinusitis"]|14596
+312437|["Dyspnea"]|197
+80809|["Rheumatoid arthritis"]|82
+443601|["Chronic kidney disease stage 2"]|999
+81151|["Sprain of ankle"]|1184
+255848|["Pneumonia"]|443
+4147326|["Sore throat symptom"]|127
+37395648|["Primary small cell malignant neoplasm of lung, TNM stage 1"]|136
+40491961|["Sepsis due to Pseudomonas"]|5
+45769019|["Female infertility due to cystic fibrosis"]|13
+199076|["Tubal pregnancy"]|426
+4329041|["Pain"]|6
+4309238|["Social isolation"]|55648
+4079750|["Osteoarthritis of knee"]|1335
+4132891|["Chronic low back pain"]|2366
+433125|["Infection due to Staphylococcus aureus"]|6
+4245614|["Bleeding from anus"]|116
+4113008|["Laceration of hand"]|377
+4218106|["Alcoholism"]|603
+4306084|["Dislocation of hip joint"]|3
+4217975|["Normal pregnancy"]|2259
+434490|["Chill"]|116
+4311629|["Impaired glucose tolerance"]|8742
+432867|["Hyperlipidemia"]|3542
+4029498|["Seizure disorder"]|459
+4329847|["Myocardial infarction"]|800
+4115276|["Non-small cell lung cancer"]|685
+201826|["Type 2 diabetes mellitus"]|13259
+319049|["Acute respiratory failure"]|220
+77074|["Joint pain"]|139
+137613|["Eclampsia in pregnancy"]|99
+4266842|["Dribbling from mouth"]|9
+4141827|["Transformed migraine"]|96
+436096|["Chronic pain"]|836
+4251306|["Stress"]|278973
+4134120|["Cerebral palsy"]|16
+4220631|["Injury of kidney"]|55
+79740|["Overlapping malignant neoplasm of colon"]|243
+4048171|["Perennial allergic rhinitis with seasonal variation"]|4
+4109685|["Laceration of foot"]|379
+80502|["Osteoporosis"]|2177
+75036|["Localized, primary osteoarthritis of the hand"]|554
+78272|["Sprain of wrist"]|494
+4158346|["Respiratory distress"]|326
+4079749|["Osteoarthritis of hip"]|524
+4112853|["Malignant tumor of breast"]|450
+432545|["Bacterial infectious disease"]|27
+132797|["Sepsis"]|667
+40318618|["Complete miscarriage"]|227
+4132546|["Traumatic brain injury"]|178
+441267|["Cystic fibrosis"]|23
+4112343|["Acute viral pharyngitis"]|8015
+135333|["Pressure ulcer"]|4
+198809|["Acute cholecystitis"]|58
+258780|["Emphysematous bronchitis"]|360
+196456|["Gallstone"]|58
+196236|["Septic shock"]|209
+4149245|["Rupture of patellar tendon"]|85
+439777|["Anemia"]|10562
+36674642|["Sepsis caused by virus"]|190
+4299128|["Full thickness burn"]|23
+372328|["Otitis media"]|346
+4212197|["Meningomyelocele"]|4
+4311280|["Injury of heart"]|53
+4062639|["Meningocele"]|2
+4096715|["Vomiting symptom"]|53
+4296205|["Partial thickness burn"]|195
+440086|["Child attention deficit disorder"]|3
+4144583|["Diabetes mellitus due to cystic fibrosis"]|23
+4280726|["Seasonal allergic rhinitis"]|1
+381316|["Cerebrovascular accident"]|2553
+4223659|["Fatigue"]|337
+4329728|["Spasticity"]|13
+192279|["Disorder of kidney due to diabetes mellitus"]|7094
+436940|["Metabolic syndrome X"]|13008
+4172829|["Limited social contact"]|56272
+4001336|["Concussion injury of brain"]|51
+40489907|["Sepsis due to Staphylococcus aureus"]|4
+4146173|["Injury of tendon of the rotator cuff of shoulder"]|203
+4316217|["Primary fibromyalgia syndrome"]|57
+260139|["Acute bronchitis"]|6612
+443614|["Chronic kidney disease stage 1"]|6571
+195588|["Cystitis"]|203
+437663|["Fever"]|766
+4283893|["Sinusitis"]|820
+45768439|["Acute pulmonary embolism"]|119
+4008261|["Infection due to Pseudomonas aeruginosa"]|7
+4152280|["Major depressive disorder"]|203
+4043738|["Hydrocephalus"]|4
+4056621|["Recurrent urinary tract infection"]|141
+317576|["Coronary arteriosclerosis"]|2357
+4214376|["Hyperglycemia"]|7048
+4262136|["Blighted ovum"]|123
+4278672|["Fracture of forearm"]|868
+317009|["Asthma"]|18
+4160024|["Poor muscle tone"]|7
+4021336|["At risk for suicide"]|5
+437390|["Hypoxemia"]|326
+4066995|["Fracture of vertebral column with spinal cord injury"]|14
+40480160|["Osteoporotic fracture"]|918
+261687|["Hemoptysis"]|12
+201965|["Shock"]|136

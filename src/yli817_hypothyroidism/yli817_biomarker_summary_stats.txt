@@ -1,0 +1,20 @@
+
+=== Glucose (concept_id=3004501) ===
+3×7 DataFrame
+ Row │ cohort       n      mean     median   std      min      max
+     │ String       Int64  Float64  Float64  Float64  Float64  Float64
+─────┼─────────────────────────────────────────────────────────────────
+   1 │ T2DM         10635  98.3157     97.0  22.4949     64.0    199.7
+   2 │ Hypothyroid   1228  81.4239     81.4  10.6101     64.1     99.8
+   3 │ Both           239  97.9958     99.6  17.312      65.7    169.4
+
+
+
+=== Free T4 (concept_id=3008598) ===
+3×7 DataFrame
+ Row │ cohort       n      mean        median   std          min      max
+     │ String       Int64  Float64     Float64  Float64      Float64  Float64
+─────┼────────────────────────────────────────────────────────────────────────
+   1 │ T2DM             0  NaN           NaN    NaN            NaN      NaN
+   2 │ Hypothyroid    474    0.255063      0.3    0.0925656      0.1      0.4
+   3 │ Both            56    0.2375        0.2    0.0843424      0.1      0.4

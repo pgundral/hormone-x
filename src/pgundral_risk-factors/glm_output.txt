@@ -1,0 +1,23 @@
+StatsModels.TableRegressionModel{GeneralizedLinearModel{GLM.GlmResp{Vector{Float64}, Binomial{Float64}, ProbitLink}, GLM.DensePredChol{Float64, LinearAlgebra.CholeskyPivoted{Float64, Matrix{Float64}, Vector{Int64}}}}, Matrix{Float64}}
+
+dm_true ~ 1 + male + female + age + white + black + asian + native + hispanic + triglyc + lipid + tension + kidney + a1c
+
+Coefficients:
+────────────────────────────────────────────────────────────────────────────────────
+                    Coef.     Std. Error       z  Pr(>|z|)    Lower 95%    Upper 95%
+────────────────────────────────────────────────────────────────────────────────────
+(Intercept)  -2.19771        0.0341269    -64.40    <1e-99   -2.2646      -2.13082
+male          0.0          NaN            NaN       NaN     NaN          NaN
+female       -0.107541       0.0106643    -10.08    <1e-23   -0.128442    -0.0866388
+age           0.015248       0.000233988   65.17    <1e-99    0.0147894    0.0157066
+white        -0.144467       0.0265663     -5.44    <1e-07   -0.196536    -0.0923979
+black         0.188101       0.0308251      6.10    <1e-08    0.127685     0.248517
+asian         0.320959       0.0344002      9.33    <1e-19    0.253535     0.388382
+native        0.0          NaN            NaN       NaN     NaN          NaN
+hispanic      0.000949204    0.0149797      0.06    0.9495   -0.0284105    0.0303089
+triglyc      -0.582737       0.298654      -1.95    0.0510   -1.16809      0.0026139
+lipid        -1.27393        0.0251898    -50.57    <1e-99   -1.3233      -1.22456
+tension       0.641487       0.0105935     60.55    <1e-99    0.620724     0.66225
+kidney        6.16181        2.10555        2.93    0.0034    2.03502     10.2886
+a1c          -0.139598       0.00213765   -65.30    <1e-99   -0.143788    -0.135409
+────────────────────────────────────────────────────────────────────────────────────
